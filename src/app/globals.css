@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  /* Cannon Contracting Brand Palette */
+  --brand-blue: #1b6ca8;
+  --brand-blue-hover: #2480c4;
+  --brand-navy: #0e3a5d;
+  --brand-green: #2d8a5e;
+  --brand-green-subtle: rgba(45, 138, 94, 0.16);
+
+  /* Architectural Neutrals (Muro-inspired) */
+  --surface-black: #101214;
+  --surface-charcoal: #191d20;
+  --surface-elevated: #21262a;
+  --surface-white: #ffffff;
+  --surface-offwhite: #f4f5f3;
+
+  --text-primary-dark: #ffffff;
+  --text-secondary-dark: #92999c;
+  --text-primary-light: #101214;
+  --text-secondary-light: #4f5659;
+
+  --border-dark: rgba(255, 255, 255, 0.1);
+  --border-light: rgba(16, 18, 20, 0.1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--surface-black);
+    color: var(--text-primary-dark);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: var(--brand-blue);
+    color: #ffffff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
